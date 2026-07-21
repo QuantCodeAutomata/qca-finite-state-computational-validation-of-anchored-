@@ -1,0 +1,9 @@
+panel,axiom,delta,residual,ok
+Panel_A,normalization,0.3,0.0,True
+Panel_A,S_additivity,0.3,7.836986615217256e-11,True
+Panel_A,convexity,0.3,0.0,True
+Panel_A,positive_homogeneity,0.3,1.7281892583653757e-10,True
+Panel_B,normalization,0.3,0.0,True
+Panel_B,S_additivity,0.3,5.335613062484867e-10,True
+Panel_B,convexity,0.3,0.0,True
+Panel_B,positive_homogeneity,0.3,1.5462986446834748e-10,True

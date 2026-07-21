@@ -1,0 +1,4 @@
+panel,rho,family,sup_lip_norm,rho_limit,liminf_estimate,fatou_residual,fatou_satisfied
+Panel_A,worst_case,A,2.0,1.0,1.05,0.0,True
+Panel_D,worst_case,A,2.000000000000038,1.0000000000000009,1.050000000000001,0.0,True
+Panel_A,entropic,A,2.0,-0.12623169951130397,-0.10113786979393846,0.0,True

@@ -1,0 +1,5 @@
+panel,metric_valid,admissible,kappa,violations
+Panel_A,True,True,1.0,
+Panel_B,True,True,1.0,
+Panel_D,True,True,1.0,
+Panel_D_bad,True,True,0.05000000000000001,

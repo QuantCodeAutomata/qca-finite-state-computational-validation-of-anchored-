@@ -1,0 +1,11 @@
+panel,axiom,residual,ok
+Panel_A,normalization,0.0,True
+Panel_A,S_additivity,0.0,True
+Panel_A,monotonicity,0.0,True
+Panel_A,convexity,0.0,True
+Panel_A,positive_homogeneity,0.0,True
+Panel_B,normalization,0.0,True
+Panel_B,S_additivity,0.0,True
+Panel_B,monotonicity,0.0,True
+Panel_B,convexity,0.0,True
+Panel_B,positive_homogeneity,0.0,True
